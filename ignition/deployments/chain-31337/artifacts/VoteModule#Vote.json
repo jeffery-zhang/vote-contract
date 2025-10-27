@@ -1,0 +1,206 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "Vote",
+  "sourceName": "contracts/Vote.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_endTime",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "voter",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint8",
+          "name": "proposal",
+          "type": "uint8"
+        }
+      ],
+      "name": "Voted",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "endTime",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "proposalA",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "proposalB",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "proposalC",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "proposalD",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint8",
+          "name": "_proposal",
+          "type": "uint8"
+        }
+      ],
+      "name": "vote",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "voteA",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "voteB",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "voteC",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "voteD",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "voted",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "votes",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b5060405161046e38038061046e833981016040819052602b916032565b6001556048565b5f602082840312156041575f5ffd5b5051919050565b610419806100555f395ff3fe608060405234801561000f575f5ffd5b50600436106100b1575f3560e01c8063aec2ccae1161006e578063aec2ccae146100fb578063b3f98adc1461012d578063e168c3ec14610142578063e98fb0a91461014a578063fb32aedb14610153578063fc79c9d11461015b575f5ffd5b80633197cbb6146100b55780633fcabbc4146100d157806355416e06146100d95780636bd4c024146100e15780639a59dd93146100ea5780639dcee160146100f3575b5f5ffd5b6100be60015481565b6040519081526020015b60405180910390f35b6005546100be565b6002546100be565b6100be60045481565b6100be60025481565b6004546100be565b61011d610109366004610351565b5f6020819052908152604090205460ff1681565b60405190151581526020016100c8565b61014061013b36600461037e565b610164565b005b6100be610321565b6100be60055481565b6003546100be565b6100be60035481565b60015442106101ac5760405162461bcd60e51b815260206004820152600f60248201526e766f74696e6720657870697265642160881b60448201526064015b60405180910390fd5b60018160ff16101580156101c4575060048160ff1611155b6102035760405162461bcd60e51b815260206004820152601060248201526f1a5b9d985b1a59081c1c9bdc1bdcd85b60821b60448201526064016101a3565b335f9081526020819052604090205460ff16156102535760405162461bcd60e51b815260206004820152600e60248201526d616c726561647920766f7465642160901b60448201526064016101a3565b335f908152602081905260409020805460ff1916600190811790915560ff821690036102925760028054905f610288836103b2565b91905055506102e6565b8060ff166002036102ac5760038054905f610288836103b2565b8060ff166003036102c65760048054905f610288836103b2565b8060ff166004036102e65760058054905f6102e0836103b2565b91905055505b60405160ff8216815233907f14075e33dffdc00c1fcaf75d0f86d667170be57fb566b12b41b499e5fa53b1259060200160405180910390a250565b5f60055460045460035460025461033891906103ca565b61034291906103ca565b61034c91906103ca565b905090565b5f60208284031215610361575f5ffd5b81356001600160a01b0381168114610377575f5ffd5b9392505050565b5f6020828403121561038e575f5ffd5b813560ff81168114610377575f5ffd5b634e487b7160e01b5f52601160045260245ffd5b5f600182016103c3576103c361039e565b5060010190565b808201808211156103dd576103dd61039e565b9291505056fea2646970667358221220c1482dde349a1c474cff17f329da19c17ce1aa9070f9af224765f5d21682064b64736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b50600436106100b1575f3560e01c8063aec2ccae1161006e578063aec2ccae146100fb578063b3f98adc1461012d578063e168c3ec14610142578063e98fb0a91461014a578063fb32aedb14610153578063fc79c9d11461015b575f5ffd5b80633197cbb6146100b55780633fcabbc4146100d157806355416e06146100d95780636bd4c024146100e15780639a59dd93146100ea5780639dcee160146100f3575b5f5ffd5b6100be60015481565b6040519081526020015b60405180910390f35b6005546100be565b6002546100be565b6100be60045481565b6100be60025481565b6004546100be565b61011d610109366004610351565b5f6020819052908152604090205460ff1681565b60405190151581526020016100c8565b61014061013b36600461037e565b610164565b005b6100be610321565b6100be60055481565b6003546100be565b6100be60035481565b60015442106101ac5760405162461bcd60e51b815260206004820152600f60248201526e766f74696e6720657870697265642160881b60448201526064015b60405180910390fd5b60018160ff16101580156101c4575060048160ff1611155b6102035760405162461bcd60e51b815260206004820152601060248201526f1a5b9d985b1a59081c1c9bdc1bdcd85b60821b60448201526064016101a3565b335f9081526020819052604090205460ff16156102535760405162461bcd60e51b815260206004820152600e60248201526d616c726561647920766f7465642160901b60448201526064016101a3565b335f908152602081905260409020805460ff1916600190811790915560ff821690036102925760028054905f610288836103b2565b91905055506102e6565b8060ff166002036102ac5760038054905f610288836103b2565b8060ff166003036102c65760048054905f610288836103b2565b8060ff166004036102e65760058054905f6102e0836103b2565b91905055505b60405160ff8216815233907f14075e33dffdc00c1fcaf75d0f86d667170be57fb566b12b41b499e5fa53b1259060200160405180910390a250565b5f60055460045460035460025461033891906103ca565b61034291906103ca565b61034c91906103ca565b905090565b5f60208284031215610361575f5ffd5b81356001600160a01b0381168114610377575f5ffd5b9392505050565b5f6020828403121561038e575f5ffd5b813560ff81168114610377575f5ffd5b634e487b7160e01b5f52601160045260245ffd5b5f600182016103c3576103c361039e565b5060010190565b808201808211156103dd576103dd61039e565b9291505056fea2646970667358221220c1482dde349a1c474cff17f329da19c17ce1aa9070f9af224765f5d21682064b64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/Vote.sol",
+  "buildInfoId": "solc-0_8_28-281891ed50848a9b604ea0bb5b03f15c31c1cfd5"
+}

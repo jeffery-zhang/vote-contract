@@ -1,0 +1,39 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-281891ed50848a9b604ea0bb5b03f15c31c1cfd5",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "userSourceNameMap": {
+    "contracts/Vote.sol": "project/contracts/Vote.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode",
+            "evm.deployedBytecode",
+            "evm.methodIdentifiers",
+            "metadata"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/Vote.sol": {
+        "content": "// SPDX-License-Identifier: UNLICENSED\r\npragma solidity ^0.8.28;\r\n\r\ncontract Vote {\r\n  event Voted(address indexed voter, uint8 proposal);\r\n\r\n  // 记录已投票的地址\r\n  mapping(address => bool) public voted;\r\n\r\n  // 记录投票终止时间\r\n  uint256 public endTime;\r\n\r\n  // 记录投票数\r\n  uint256 public proposalA;\r\n  uint256 public proposalB;\r\n  uint256 public proposalC;\r\n  uint256 public proposalD;\r\n\r\n  // 构造函数\r\n  constructor(uint256 _endTime) {\r\n    endTime = _endTime;\r\n  }\r\n\r\n  // 获取总投票数, view表示只读函数, 不会修改合约内部状态\r\n  function votes() public view returns (uint256) {\r\n    return proposalA + proposalB + proposalC + proposalD;\r\n  }\r\n\r\n  function voteA() public view returns (uint256) {\r\n    return proposalA;\r\n  }\r\n\r\n  function voteB() public view returns (uint256) {\r\n    return proposalB;\r\n  }\r\n\r\n  function voteC() public view returns (uint256) {\r\n    return proposalC;\r\n  }\r\n\r\n  function voteD() public view returns (uint256) {\r\n    return proposalD;\r\n  }\r\n\r\n  // 投票, 没有view修饰的函数默认为写入函数, 会修改合约状态\r\n  function vote(uint8 _proposal) public {\r\n    require(block.timestamp < endTime, \"voting expired!\");\r\n    require(_proposal >= 1 && _proposal <= 4, \"invalid proposal\");\r\n    require(!voted[msg.sender], \"already voted!\");\r\n\r\n    // 记录投票人\r\n    voted[msg.sender] = true;\r\n\r\n    // 记录选项数量\r\n    if (_proposal == 1) {\r\n      proposalA++;\r\n    } else if (_proposal == 2) {\r\n      proposalB++;\r\n    } else if (_proposal == 3) {\r\n      proposalC++;\r\n    } else if (_proposal == 4) {\r\n      proposalD++;\r\n    }\r\n\r\n    // 提交投票事件\r\n    emit Voted(msg.sender, _proposal);\r\n  }\r\n}"
+      }
+    }
+  }
+}
